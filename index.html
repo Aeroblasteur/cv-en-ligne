@@ -1,20 +1,224 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CV en ligne</title>
 
     <link rel="icon" type="image/png" href="assets/images/favicon.png">
-    
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        rel="stylesheet">
 
     <link rel="stylesheet" href="assets/css/style.css">
 
 </head>
+
 <body>
-    
+
+    <header>
+        <img src="assets/images/photo-profil.webp"
+            alt="Photo de profil me représentant en tenue de motard à côté de ma moto" class="photo-profil">
+
+        <div class="informations-personnelles">
+            <h1>Alex Boutvillain</h1>
+            <p>Développeur Web et Web Mobile</p>
+
+
+            <div class="coordonnees">
+
+                <address>
+                    <div class="mail">
+                        <img src="assets/images/icons/email.svg" alt="">
+                        <a href="mailto:alexbtn80@hotmail.com">alexbtn80@hotmail.com</a>
+                    </div>
+                    <div class="adresse">
+                        <img src="assets/images/icons/adresse.svg" alt="">
+                        <a href="https://www.google.com/maps/search/?api=1&query=80610+Bettencourt-Saint-Ouen"
+                            target="_blank" rel="noopener noreferrer">80610 Bettencourt-Saint-Ouen</a>
+                    </div>
+                    <div class="telephone">
+                        <img src="assets/images/icons/telephone.svg" alt="">
+                        <a href="tel:0669696969">0669696969</a>
+                    </div>
+                </address>
+
+                <div class="permis">
+                    <img src="assets/images/icons/permis.svg" alt="">
+                    <p>Permis A et B</p>
+                </div>
+            </div>
+        </div>
+
+    </header>
+
+    <main>
+
+        <aside class="colonne-gauche">
+            <section class="competences">
+                <h2>Compétences</h2>
+                <ul>
+                    <li>
+                        <span>HTML</span>
+                        <span class="etoiles" role="img" aria-label="Niveau 3 sur 5">★★★☆☆</span>
+                    </li>
+                    <li>
+                        <span>CSS</span>
+                        <span class="etoiles" role="img" aria-label="Niveau 3 sur 5">★★★☆☆</span>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="langues">
+                <h2>Langues</h2>
+                <ul>
+                    <li>
+                        <span>Français</span>
+                        <span>Langue maternelle</span>
+                    </li>
+                    <li>
+                        <span>Anglais</span>
+                        <span>Débutant</span>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="qualites">
+                <h2>Qualités</h2>
+                <ul>
+                    <li>Esprit d'équipe</li>
+                    <li>Autonomie</li>
+                    <li>Organisation</li>
+                    <li>Créativité</li>
+                </ul>
+            </section>
+
+            <section class="interet">
+                <h2>Centres d'intérêt</h2>
+                <ul>
+                    <li>Jeux vidéo</li>
+                    <li>Moto</li>
+                    <li>Technologie</li>
+                </ul>
+            </section>
+
+        </aside>
+
+        <div class="colonne-droite">
+            <section class="presentation">
+                <h2>Profil</h2>
+                <p>Passionné par l'informatique et les nouvelles technologies, je suis un développeur web junior
+                    souhaitant mettre ses compétences au service de projets innovants et responsables.
+                    Curieux, autonome et organisé, j'aime apprendre de nouvelles technologies, relever des défis et
+                    trouver des solutions aux problèmes rencontrés.
+                    Je souhaite intégrer une équipe dynamique afin de développer mes compétences, partager mes
+                    connaissances et participer à la création de solutions numériques modernes, accessibles et
+                    respectueuses de l'environnement.
+                </p>
+            </section>
+
+            <section class="formation">
+                <h2>Formations</h2>
+                <article class="parcours">
+                    <h3>Titre professionnel Développeur Web et Web Mobile</h3>
+                    <p>
+                        <a href="https://www.centre-europeen-formation.fr/" target="_blank"
+                            rel="noopener noreferrer">Centre Européen de Formation</a>
+                    </p>
+                    <span class="dates">
+                        <time datetime="2026-10">Octobre 2026</time> – En cours
+                    </span>
+                </article>
+
+                <article class="parcours">
+                    <h3>Bac professionnel Technicien en Chaudronnerie Industrielle (TCI)</h3>
+                    <p>
+                        <a href="https://www.promeo-formation.fr/nos-centres/centre-de-formation-amiens" target="_blank"
+                            rel="noopener noreferrer">PROMEO – Amiens</a>
+                    </p>
+                    <span class="dates">
+                        <time datetime="2018">2018</time>
+                    </span>
+                </article>
+            </section>
+
+            <section class="stages">
+                <h2>Stages</h2>
+                <article class="parcours">
+                    <h3>Développeur web junior</h3>
+                    <p>Pixel Studio – Amiens</p>
+                    <span class="dates">
+                        <time datetime="2026-09">Septembre 2026</time> –
+                        <time datetime="2026-10">Octobre 2026</time>
+                    </span>
+                </article>
+
+                <article class="parcours">
+                    <h3>Technicien informatique</h3>
+                    <p>Digital Solutions – Abbeville</p>
+                    <span class="dates">
+                        <time datetime="2026-06">Juin 2026</time> –
+                        <time datetime="2026-07">Juillet 2026</time>
+                    </span>
+                </article>
+            </section>
+
+            <section class="experiences">
+                <h2>Expériences professionnelles</h2>
+                <article class="parcours">
+                    <h3>Dessinateur en bureau d'études</h3>
+                    <p>
+                        <a href="https://www.alvene.com/" target="_blank" rel="noopener noreferrer">Alvene –
+                            Villers-Bocage</a>
+                    </p>
+                    <span class="dates">
+                        <time datetime="2020">2020</time> –
+                        <time datetime="2026">2026</time>
+                    </span>
+                </article>
+
+                <article class="parcours">
+                    <h3>Monteur-soudeur</h3>
+                    <p>
+                        <a href="https://www.beguet.com/" target="_blank" rel="noopener noreferrer">Beguet – Culoz</a>
+                    </p>
+                    <span class="dates">
+                        <time datetime="2019">2019</time> –
+                        <time datetime="2020">2020</time>
+                    </span>
+                </article>
+
+                <article class="parcours">
+                    <h3>Apprenti chaudronnier</h3>
+                    <p>CS2T – La Chaussée-Tirancourt</p>
+                    <span class="dates">
+                        <time datetime="2016">2016</time> –
+                        <time datetime="2018">2018</time>
+                    </span>
+                </article>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="reseaux-sociaux">
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+                <img src="assets/images/icons/linkedin.svg" alt="LinkedIn">
+            </a>
+
+            <a href="https://github.com/Aeroblasteur" target="_blank" rel="noopener noreferrer">
+                <img src="assets/images/icons/github.svg" alt="GitHub">
+            </a>
+
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                <img src="assets/images/icons/instagram.svg" alt="Instagram">
+            </a>
+        </div>
+        <p>Mis à jour le <time datetime="2026-12-16">16/12/2026</time></p>
+    </footer>
 </body>
+
 </html>
