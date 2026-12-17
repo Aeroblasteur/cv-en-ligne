@@ -195,5 +195,42 @@ address {
 }
 
 .colonne-gauche section {
-    margin-bottom: 15px;
+    margin-bottom: 25px;
 }
+
+.presentation p {
+    text-align: justify;
+    text-indent: 30px;
+    line-height: 1.4;
+}
+
+.parcours h3 {
+    margin: 0;
+}
+
+.parcours p {
+    margin: 0;
+    font-style: italic;
+    font-size: 0.9rem;
+}
+
+.parcours a {
+    color: var(--color-text);
+    text-decoration: none;
+}
+
+.dates {
+    color: var(--color-primary);
+    font-size: 0.9rem;
+    white-space: nowrap;
+    text-align: right;
+}
+
+.parcours {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 15px;
+    gap: 15px;
+}
+
