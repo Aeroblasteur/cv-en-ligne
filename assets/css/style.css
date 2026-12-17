@@ -234,3 +234,29 @@ address {
     gap: 15px;
 }
 
+footer {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    text-align: center;
+    padding: 20px;
+}
+
+.reseaux-sociaux {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.reseaux-sociaux img {
+    width: 30px;
+    height: 30px;
+    filter: brightness(0) invert(1);
+}
+
+footer p {
+    font-style: italic;
+    font-size: 0.8rem;
+    margin-bottom: 0;
+}
+
