@@ -1,3 +1,8 @@
+
+/* ========================================
+   1. IMPORTATION DES POLICES
+   ======================================== */
+
 @font-face {
     font-family: "Raleway";
     src: url("../fonts/Raleway-Regular.ttf") format("truetype");
@@ -30,6 +35,11 @@
     font-display: swap;
 }
 
+
+/* ========================================
+   2. VARIABLES DE COULEURS
+   ======================================== */
+
 :root {
     --color-primary: #17abb3;
     --color-text: #333333;
@@ -38,8 +48,17 @@
     --color-white: #ffffff;
 }
 
+
+/* ========================================
+   3. STYLES GENERAUX
+   ======================================== */
+
 * {
     box-sizing: border-box;
+}
+
+html {
+    background-color: var(--color-light-grey);
 }
 
 body {
@@ -51,9 +70,118 @@ body {
     font-size: 1rem;
 }
 
+/* Polices et mise en forme des titres */
+
 h1, h2, h3 {
     font-family: "Lato", sans-serif;
 }
+
+h1 {
+    font-size: 3rem;
+    margin: 0;
+}
+
+h2 {
+    color: var(--color-primary);
+    font-size: 1.5rem;
+    border-bottom: 1px solid var(--color-grey);
+    padding-bottom: 10px;
+    font-weight: 400;
+}
+
+h3 {
+    font-size: 1rem;
+}
+
+
+/* ========================================
+   4. EN-TETE DU CV
+   ======================================== */
+
+header {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    display: flex;
+    align-items: center;
+    padding: 30px 0;
+}
+
+/* Positionnement et apparence de la photo */
+
+.conteneur-photo {
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.photo-profil {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid var(--color-white);
+    object-fit: cover;
+    cursor: zoom-in;
+}
+
+/* Nom et intitulé professionnel */
+
+.informations-personnelles {
+    flex: 1;
+    text-align: center;
+}
+
+.informations-personnelles > p {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+/* Organisation des coordonnées */
+
+.coordonnees {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    text-align: left;
+}
+
+.colonne-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+address {
+    font-style: normal;
+}
+
+.mail, .adresse, .telephone, .permis {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.permis p {
+    margin: 0;
+}
+
+/* Apparence des icônes et des liens */
+
+.coordonnees img {
+    width: 20px;
+    height: 20px;
+    filter: brightness(0) invert(1);
+}
+
+.coordonnees a {
+    color: var(--color-white);
+    text-decoration: none;
+}
+
+
+/* ========================================
+   5. STRUCTURE PRINCIPALE DU CV
+   ======================================== */
 
 main {
     display: flex;
@@ -71,93 +199,18 @@ main {
     padding: 30px;
 }
 
-h2 {
-    color: var(--color-primary);
-    font-size: 1.5rem;
-    border-bottom: 1px solid #cccccc;
-    padding-bottom: 10px;
+
+/* ========================================
+   6. COLONNE DE GAUCHE
+   ======================================== */
+
+/* Espacement des différentes rubriques */
+
+.colonne-gauche section {
+    margin-bottom: 25px;
 }
 
-h3 {
-    font-size: 1rem;
-}
-
-header {
-    background-color: var(--color-primary);
-    color: var(--color-white);
-    display: flex;
-    align-items: center;
-    padding: 30px 0;
-}
-
-.photo-profil {
-    width: 150px;
-    height: 150px;
-    border-radius: 50%;
-    border: 4px solid var(--color-white);
-    object-fit: cover;
-    cursor: zoom-in;
-}
-
-.informations-personnelles {
-    flex: 1;
-    text-align: center;
-}
-
-h1 {
-    font-size: 3rem;
-    margin: 0;
-}
-
-.informations-personnelles > p {
-    font-size: 1.5rem;
-    font-weight: 700;
-}
-
-.coordonnees img {
-    width: 20px;
-    height: 20px;
-    filter: brightness(0) invert(1);
-}
-
-.coordonnees a {
-    color: var(--color-white);
-    text-decoration: none;
-}
-
-address {
-    font-style: normal;
-}
-
-.mail, .adresse, .telephone, .permis {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-}
-
-.permis p {
-    margin: 0;
-}
-
-.conteneur-photo {
-    width: 30%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.coordonnees {
-    display: flex;
-    justify-content: center;
-    gap: 30px;
-    text-align: left;
-}
-
-.colonne-contact {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-}
+/* Compétences et langues */
 
 .competences ul, .langues ul {
     list-style: none;
@@ -171,15 +224,19 @@ address {
     margin-bottom: 8px;
 }
 
+.competences li span:first-child,
+.langues li span:first-child {
+    font-weight: bold;
+}
+
+/* Mise en forme des étoiles */
+
 .etoiles {
     color: var(--color-primary);
     font-size: 1.2rem;
 }
 
-.competences li span:first-child,
-.langues li span:first-child {
-    font-weight: bold;
-}
+/* Qualités et centres d'intérêt */
 
 .qualites ul, .interet ul {
     list-style-type: square;
@@ -190,14 +247,19 @@ address {
     margin-bottom: 5px;
 }
 
-.qualites li::marker, 
+/* Personnalisation des puces */
+
+.qualites li::marker,
 .interet li::marker {
     color: var(--color-primary);
 }
 
-.colonne-gauche section {
-    margin-bottom: 25px;
-}
+
+/* ========================================
+   7. COLONNE DE DROITE
+   ======================================== */
+
+/* Texte de présentation */
 
 .presentation p {
     text-align: justify;
@@ -205,9 +267,23 @@ address {
     line-height: 1.4;
 }
 
+/* Formations, stages et expériences */
+
+.parcours {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 15px;
+    gap: 15px;
+    border-left: 4px solid transparent;
+    padding: 5px 10px;
+}
+
 .parcours h3 {
     margin: 0;
 }
+
+/* Mise en forme des établissements */
 
 .parcours p {
     margin: 0;
@@ -220,6 +296,8 @@ address {
     text-decoration: none;
 }
 
+/* Alignement et apparence des dates */
+
 .dates {
     color: var(--color-primary);
     font-size: 0.9rem;
@@ -227,15 +305,10 @@ address {
     text-align: right;
 }
 
-.parcours {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    margin-bottom: 15px;
-    gap: 15px;
-    border-left: 4px solid transparent;
-    padding: 5px 10px;
-}
+
+/* ========================================
+   8. PIED DE PAGE
+   ======================================== */
 
 footer {
     background-color: var(--color-primary);
@@ -244,6 +317,8 @@ footer {
     padding: 20px;
 }
 
+/* Positionnement des réseaux sociaux */
+
 .reseaux-sociaux {
     display: flex;
     justify-content: center;
@@ -251,11 +326,15 @@ footer {
     gap: 20px;
 }
 
+/* Apparence des icônes */
+
 .reseaux-sociaux img {
     width: 30px;
     height: 30px;
     filter: brightness(0) invert(1);
 }
+
+/* Date de dernière mise à jour */
 
 footer p {
     font-style: italic;
@@ -263,10 +342,19 @@ footer p {
     margin-bottom: 0;
 }
 
+
+/* ========================================
+   9. EFFETS GRAPHIQUES AU SURVOL
+   ======================================== */
+
+/* Survol des formations, stages et expériences */
+
 .parcours:hover {
     background-color: var(--color-grey);
     border-left-color: var(--color-primary);
 }
+
+/* Réduction de l'opacité des réseaux sociaux */
 
 .reseaux-sociaux a:hover {
     opacity: 0.7;
