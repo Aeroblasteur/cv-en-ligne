@@ -74,6 +74,8 @@ main {
 h2 {
     color: var(--color-primary);
     font-size: 1.5rem;
+    border-bottom: 1px solid #cccccc;
+    padding-bottom: 10px;
 }
 
 h3 {
@@ -154,4 +156,44 @@ address {
     display: flex;
     flex-direction: column;
     gap: 10px;
+}
+
+.competences ul, .langues ul {
+    list-style: none;
+    padding: 0;
+}
+
+.competences li, .langues li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.etoiles {
+    color: var(--color-primary);
+    font-size: 1.2rem;
+}
+
+.competences li span:first-child,
+.langues li span:first-child {
+    font-weight: bold;
+}
+
+.qualites ul, .interet ul {
+    list-style-type: square;
+    padding-left: 15px;
+}
+
+.qualites li, .interet li {
+    margin-bottom: 5px;
+}
+
+.qualites li::marker, 
+.interet li::marker {
+    color: var(--color-primary);
+}
+
+.colonne-gauche section {
+    margin-bottom: 15px;
 }
